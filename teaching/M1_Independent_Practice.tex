@@ -1,0 +1,134 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=22mm]{geometry}
+\usepackage{amsmath,amssymb,xcolor}
+\definecolor{sea}{HTML}{11636C}
+\definecolor{navy}{HTML}{163248}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\renewcommand{\baselinestretch}{1.12}
+\newcommand{\head}[3]{{\sffamily\bfseries\color{sea} MATHEMATICS I \hfill #1 \quad / \quad #2}\par
+{\color{sea}\hrule height 1.1pt}\vspace{5mm}
+{\LARGE\sffamily\bfseries\color{navy}#3}\par\medskip}
+\newcommand{\task}[2]{\par\medskip{\sffamily\bfseries\large\color{sea}#1}\hfill{\small\sffamily#2}\par}
+\newcommand{\spacefor}[1]{\vspace{#1}\par{\color{sea!30}\hrule}\par}
+\begin{document}
+\head{STUDENT SHEET}{01}{When do two expressions agree?}
+Use radians. Work individually. You may compare ideas with a neighbor. For each transformation, be ready to say which values of $x$ it allows.
+\task{1 \quad Recall the unit circle}{Opening review}
+After the review, give all real solutions of $\sin x=0$ and of $\cos x=-1$. How are the two solution sets related?
+\spacefor{21mm}
+\task{2 \quad Verify an identity}{At the board}
+Find the domain of each side separately. Then show that on their common domain,
+\[
+ \frac{1-\cos x}{\sin x}=\frac{\sin x}{1+\cos x}.
+\]
+What factor would turn $1-\cos x$ into $\sin^2x$? Reverse the argument. Why does it fail at zero?
+\spacefor{15mm}
+\task{3 \quad Compare two methods}{8 minutes of practice}
+Prove the following identity. Try using the preceding result, then check your answer by using a common denominator. Why is the substitution valid on the domain of the sum?
+\[
+ \frac{\sin x}{1+\cos x}+\frac{1+\cos x}{\sin x}=2\csc x.
+\]
+\spacefor{16mm}
+\task{4 \quad Solve an equation}{10 minutes of practice}
+Solve $(1-\cos x)/\sin x=1$ on $[0,2\pi)$. Check each candidate in the original equation. Explain why each rejected value failed.
+\spacefor{15mm}
+\task{5 \quad Exit question}{Individual response}
+What idea mattered most today? Explain why you rejected $0$ and $3\pi/2$ for different reasons.
+\spacefor{6mm}
+\textbf{On your own.} Solve $(1+\cos x)/\sin x=1$ on the same interval. If stuck, mark the last line you can justify and write down a question about the next step.
+\newpage
+\head{STUDENT SHEET}{02}{Which line fits the conditions?}
+Work individually and check each equation against the given points. You may discuss your reasoning with a neighbor.
+\task{1 \quad Compare two changes}{Opening review}
+Plot $A=(-2,1)$, $B=(4,4)$ and $C=(-2,4)$. Find the horizontal and vertical changes from $A$ to each of the other points. Which slope can you calculate?
+\spacefor{22mm}
+\task{2 \quad Build an equation}{At the board}
+Use the slope of $AB$ and point $A$ to write a point-slope equation. Rewrite it as $ax+by=c$. Check both $A$ and $B$.
+\spacefor{15mm}
+\task{3 \quad Test a proposed line}{8 minutes of practice}
+A student proposes $y=\tfrac12x+2$ for the line through $P=(2,-1)$ parallel to $AB$. Which condition does it satisfy? Repair the equation and find its two axis intercepts.
+\spacefor{20mm}
+\task{4 \quad A different representation}{10 minutes of practice}
+Find the line through $P$ parallel to $AC$. Can you write it as $y=mx+b$? Find its intersection with $AB$ and explain how to check your result.
+\spacefor{23mm}
+\task{5 \quad Exit question}{Individual response}
+A line through $P$ has slope zero. Write its equation. How does it differ from the line in Task 4?
+\spacefor{7mm}
+\textbf{On your own.} Find the line through $P$ perpendicular to $AB$. How can you check both conditions? Mark any step for which you would like guidance.
+\newpage
+\setlength{\parskip}{3pt}\head{INSTRUCTOR KEY}{01}{Trigonometric identities and equations}
+Ask for the last step a student understands. Offer a hint and let the student continue. Times are illustrative.
+
+\task{Opening review}{0--10 min} Sketch the unit circle and recall how the coordinates represent cosine and sine. End with two brief questions. Where is $\sin x=0$? Where is $\cos x=-1$? Record $k\pi$ and $(2k+1)\pi$, respectively, for $k\in\mathbb Z$.
+
+\task{1. Identify the domain}{10--25 min} Explain the restriction on a quotient and define $\csc x=1/\sin x$. At the board, identify the excluded inputs of $(1-\cos x)/\sin x$. Ask each student to do the same for $\sin x/(1+\cos x)$. Compare the exclusions at $0$ and $\pi$. The first expression excludes every multiple of $\pi$, the second only odd multiples. Their common domain excludes all multiples of $\pi$.
+
+\task{2. Choose a factor}{25--40 min} Recall the Pythagorean identity. At the board, ask which factor turns $1-\cos x$ into $\sin^2 x$. On the common domain, obtain
+\[
+ \frac{1-\cos x}{\sin x}
+ =\frac{(1-\cos x)(1+\cos x)}{\sin x(1+\cos x)}
+ =\frac{\sin x}{1+\cos x}.
+\]
+Ask students to reverse the argument by multiplying the right side by $(1-\cos x)/(1-\cos x)$. Check the cancellation and discuss the multiplier with a neighbor. If needed, ask what product gives $1-\cos^2 x$. Discuss why the reversed argument fails at zero.
+
+\task{3. Justify a substitution}{40--55 min} Explain how equal expressions can be exchanged on their common domain. At the board, simplify $(1-\cos x)/\sin x+\cos x/\sin x$. Use the preceding identity and then a common denominator to verify
+\[
+ \frac{\sin x}{1+\cos x}+\frac{1+\cos x}{\sin x}=2\csc x.
+\]
+If expansion stalls, ask for $(1+u)^2$ with $u=\cos x$. Substitution gives $2/\sin x$ immediately. A common denominator gives numerator $2(1+\cos x)$ over $\sin x(1+\cos x)$. For peer help, ask which denominator would make addition immediate. For a challenge, replace the second term in the exercise by $\cos x$. The substitution now loses $x=0$, where the original sum equals 1.
+
+\task{4. Check candidate solutions}{55--75 min} Contrast an identity with an equation. On $[0,2\pi)$ factor $\sin^2 x=\sin x$ to obtain $0,\pi/2,\pi$. Ask each student to solve $(1-\cos x)/\sin x=1$ on the same interval. Squaring $\sin x+\cos x=1$ gives $\sin x\cos x=0$. The domain excludes $0,\pi$. Substitution rejects $3\pi/2$, leaving only $\pi/2$.
+
+\task{Closing}{75--80 min} Review the identity and ask which restriction mattered most. Why reject $0$ and $3\pi/2$? The first makes the quotient undefined. The second gives $-1$. For practice, solve $(1+\cos x)/\sin x=1$ on the same interval. Only $\pi/2$ works.
+
+\newpage
+\setlength{\parskip}{6pt}\head{INSTRUCTOR KEY}{02}{Equations of lines}
+\textbf{Aim.} Students choose a representation that works for the requested direction and use a point to determine the line. Ask which condition the student has checked and leave the next check to them.
+\task{Review \quad 0--10 minutes}{Task 1}
+Review how to find changes in coordinates. From $A$ to $B$ the changes are $(6,3)$, so the slope is $3/6=1/2$. From $A$ to $C$ the changes are $(0,3)$. The quotient $3/0$ is undefined. Ask a student to trace the direction of travel on the graph before naming the slope.
+\task{Cycle 1 \quad 10--40 minutes}{Tasks 2 and 3}
+\textbf{Lecture (6 min).} For a nonvertical line through $(x_0,y_0)$, derive $y-y_0=m(x-x_0)$ from the slope formula for a second point with $x\ne x_0$. Verify separately that the resulting equation includes the original point.
+
+\textbf{Board (8 min).} Using $A$ gives
+\[
+ y-1=\tfrac12(x+2),\qquad y=\tfrac12x+2,\qquad x-2y=-4.
+\]
+Both $-2-2(1)$ and $4-2(4)$ equal $-4$. Ask another student to start at $B$ and compare equations.
+
+\textbf{Practice (8 min) and feedback (8 min).} The proposed line has the right slope but returns $3$ at $x=2$. It is $AB$ itself. The required line is
+\[
+ y+1=\tfrac12(x-2),\qquad \boxed{y=\tfrac12x-2}.
+\]
+The intercepts are $(4,0)$ and $(0,-2)$. For peer help, ask which condition the proposed equation satisfies. For a challenge, find a parallel through $(u,v)$ off $ax+by=c$ without slopes. The equation is $ax+by=au+bv$.
+\task{Cycle 2 \quad 40--70 minutes}{Task 4}
+\textbf{Lecture (5 min) and board (8 min).} Introduce $ax+by=c$ with $(a,b)\ne(0,0)$. Setting $b=0$ gives a vertical line. Identify $AC$ as $x=-2$ and ask why a single input can correspond to many heights on it.
+
+\textbf{Practice (10 min) and feedback (7 min).} The parallel line through $P$ is $\boxed{x=2}$. It has no slope-intercept form. Substitution into $AB$ gives $y=3$. Verify $(2,3)$ by checking $2-2(3)=-4$. Compare this intersection with $P$, which lies on the vertical line but does not lie on $AB$.
+\task{Summary \quad 70--80 minutes}{Task 5}
+The horizontal line is $y=-1$. Ask which equation form students found most useful and why. Review how $ax+by=c$ includes vertical lines when $b=0$ and $a\ne0$. For practice, find the line through $P$ perpendicular to $AB$. Its slope is $-2$, giving $y=-2x+3$.
+\newpage
+\head{PLANNING TEMPLATE}{80 MIN}{Design a Mathematics I lesson}
+Topic \hrulefill\hspace{6mm} Date \hrulefill
+\task{Learning objective}{Before class}
+Which step of an independent study problem should students first try in class?
+\spacefor{10mm}
+\task{Instructor-led review}{Opening}
+Choose a prerequisite to recall and two short questions to check it.
+\spacefor{12mm}
+\newcommand{\cycle}[2]{\task{#1}{#2}
+\textbf{Lecture.} State the definition, theorem or short proof to present.
+\spacefor{7mm}
+\textbf{Board.} Which step will students propose and justify?
+\spacefor{7mm}
+\textbf{Practice.} What must students explain even if you suggest a strategy?
+\spacefor{7mm}
+\textbf{Feedback.} What hint could help? What will the student do next?
+\spacefor{7mm}}
+\cycle{Cycle \rule{9mm}{.4pt}}{Goal and practice time \rule{47mm}{.4pt}}
+\cycle{Cycle \rule{9mm}{.4pt}}{Goal and practice time \rule{47mm}{.4pt}}
+\task{Closing summary}{Final minutes}
+Choose a related task for independent study. What can students check on their own?
+\spacefor{8mm}
+\end{document}
