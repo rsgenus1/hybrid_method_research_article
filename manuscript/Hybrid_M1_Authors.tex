@@ -1,0 +1,407 @@
+\documentclass{primus}
+
+\usepackage{amsmath,amssymb}
+\usepackage{color}
+\usepackage{graphicx}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+\usepackage{booktabs}
+\usepackage{placeins}
+\setlength{\emergencystretch}{2em}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue, anchorcolor=blue,
+citecolor=blue, filecolor=blue, menucolor=blue,
+urlcolor=blue}
+
+\renewcommand{\baselinestretch}{1.26}
+
+
+
+\title{MAKING TIME FOR INDIVIDUAL HELP\\
+IN A PRECALCULUS CLASS}
+
+\keywords{precalculus, active learning, peer explanation, guided practice, grade trajectories}
+
+\author{%
+  \textbf{José Alejandro Aburto}\textsuperscript{*}\\[3pt]
+  \normalsize Universidad Autónoma de Chile, Santiago, Chile\\
+  \normalsize\href{mailto:jose.aburto@uautonoma.cl}{\texttt{jose.aburto@uautonoma.cl}}\\[2em]
+  \textbf{Pablo Quijada Zamora}\\[3pt]
+  \normalsize Universidad Santo Tomás, Santiago, Chile\\
+  \normalsize\href{mailto:pquijada2@santotomas.cl}{\texttt{pquijada2@santotomas.cl}}\\[3em]
+  \small\textsuperscript{*}Corresponding author
+}
+\hypersetup{pdftitle={Making Time for Individual Help in a Precalculus Class},
+  pdfauthor={José Alejandro Aburto and Pablo Quijada Zamora}}
+\begin{document}
+\makePtitlepage
+\makePtitle
+\begin{abstract}
+A student who hesitates to ask for help may leave class unsure how to begin an assignment. We describe how one instructor organized precalculus lessons so that students could begin each new task while help was available. After a brief instructor-led review, the class worked through short cycles of explanation, a shared example, practice and feedback. Each cycle addressed one mathematical step. Students worked individually and discussed their reasoning with nearby classmates while the instructor helped those struggling to begin. Each meeting closed with students identifying important ideas and the instructor highlighting what to practice. An 80-minute lesson illustrates how four such cycles can build toward solving a trigonometric equation. We also compared four sections taught during the same semester at a Chilean university. Each instructor taught one section in Informatics and one in Mining. All four sections had equal contact hours and shared the same lecture notes, exercise guides, exams and grading rubrics. Among students who sat each exam, both sections using the routine had higher means than both lecture sections on the last three exams. Of 175 students, 142 sat all four. Each instructor taught only one format, so the comparison cannot separate instructor and format effects.
+
+\end{abstract}
+\listkeywords
+
+\section{INTRODUCTION}
+
+Imagine a student who follows an example at the board, copies the argument and leaves the room. Only later, facing a similar problem alone, does the student discover that the first step is unclear. For a student who finds it difficult to study at home, that obstacle may persist until the next class. Even then, asking a professor about a step that everyone else seems to understand can be difficult.
+
+One of the authors faced this problem in Mathematics~I, a first-semester precalculus course. The practical question was how to make time for individual help while keeping students who were ready to proceed mathematically engaged. The instructor divided each topic into small goals and gave students an opportunity to attempt each step during class. Students who had found a way forward could explain their choices to classmates while the instructor worked with those still looking for a starting point.
+
+Consider the decision an instructor faces when two students finish a calculation while a third has yet to write anything. Moving on rewards speed at the expense of the student who is still deciding how to begin. Working the whole solution again can leave the first two students with little to do. The instructor needs a question that occupies the students who have finished and still leaves time to find out what is holding up the third.
+
+In this setting, the placement of practice matters. If the instructor presents several techniques in succession and reserves practice for the last part of class, a difficulty with the first technique may go unnoticed through several examples. A short attempt immediately after the first example gives the instructor a chance to intervene before the next example assumes that technique. It also gives the student another opportunity to use the idea while the instructor is still present.
+
+We call the format \emph{hybrid} because it combines direct instruction with individual practice and informal peer discussion in a face-to-face meeting. Our contribution is a way to plan the size and order of the tasks so that opportunities for help recur throughout the lesson. We describe the instructor's practice, illustrate it with a lesson another instructor can use, and examine how grades varied across four sections of the same course.
+
+
+\section{RELATED WORK AND THE PLANNING PROBLEM}
+
+\subsection{Classroom and course design}
+
+Kast's (1993) collaborative calculus model gives students considerable responsibility for working through problems together. In a flipped calculus course, Adams and Dove (2018) reported greater growth in achievement and higher final examination grades among students in the flipped format. Spencer et al.\ (2023) combined online preparation with in-class activities in calculus for life and management sciences. Our design retains time for peer discussion while allowing students to encounter the mathematical content for the first time with the instructor present.
+
+Other work focuses on the conditions under which instructors introduce active learning. Chamberlain et al.\ (2021) describe a large-scale transition in first-semester calculus at the University of Florida. Mingus et al.\ (2025) discuss coordination and specifications-based grading in Calculus~I, and Stone-Johnstone et al.\ (2025) examine the role of equity in faculty development. Our unit of planning is a single class meeting. An instructor can change who explains an example, when students attempt a problem, and how the class discusses errors while retaining a common syllabus and assessment schedule.
+
+Evidence on achievement and evidence on students' experiences answer different questions. Freeman et al.\ (2014) found higher average performance under active learning across undergraduate science, technology, engineering, and mathematics courses. In interviews about large college science classes, students described group work as capable of either increasing or easing anxiety (Cooper et al., 2018). Those accounts concern classroom anxiety in a broader setting. They give us reason to ask how students experience informal exchanges during mathematics practice and to avoid inferring their experience from grades alone.
+
+
+
+\subsection{What an instructor needs to plan}
+
+Lectures, peer discussion and worked examples are familiar features of undergraduate mathematics teaching. The particular planning problem here is how to arrange them so that an instructor can give sustained attention to one student without bringing the rest of the class to a halt. The arrangement can be described through three decisions.
+
+First, the instructor identifies the material that students must encounter together before they can start. In the present routine a student who has done no preparatory reading can still attempt the first problem. This choice places a constraint on the instructor. Some of the time that a flipped lesson could devote to extended problems must be used for the initial explanation.
+
+Second, the instructor chooses where to interrupt the exposition. A pause after a complete topic and a pause after a single mathematical decision can produce very different questions from students. In the latter case, a student can often point to the precise line that caused difficulty. Third, the instructor prepares a question students can explore alone or with a neighbor while the instructor is elsewhere. These decisions can be made within a common course syllabus and require no change to the examination schedule.
+
+Appendix~A gives a plan an instructor can adapt to another topic. Section~6 considers how a classroom observer could check whether students actually obtained help during the time set aside for practice.
+
+\section{DESIGNING A SEQUENCE OF SMALL GOALS}
+
+\textbf{Recover what the next task requires.} Dewey's (1938) account of continuity in experience suggests a question for the opening review. Which earlier idea will students need in the next few minutes? The instructor can reconstruct that idea briefly and use a few short questions to find out whether the class is ready to use it.
+
+\textbf{Leave one decision to the student.} Freudenthal's (1991) idea of guided reinvention informs the transition from a shared example to individual practice. The instructor may supply a definition and demonstrate a technique. Students must then decide when to use it. Keeping that decision narrow makes it easier to locate the point at which an argument breaks down.
+
+\textbf{Give an explanation a mathematical purpose.} Ernest's (1991, 2016) account of social constructivism draws attention to how a peer's question can change an argument. A student who has obtained a correct answer might be asked to explain why a particular step was legitimate. A classmate can test the explanation on a difficult case. Both students then have a mathematical task.
+
+\subsection{How small should a goal be?}
+
+A goal is small enough for this purpose when an instructor can recognize, from a brief look at a student's work, which mathematical choice the student is trying to make. Consider the instruction to verify a trigonometric identity. A blank page might mean that the student cannot identify the domain, does not recognize a useful factorization or has no idea which side to transform. Giving the same hint in all three cases is unlikely to be helpful.
+
+One way to plan the sequence is to work backwards from the final task. Suppose students will need to decide whether a candidate solution belongs to the domain of the original equation. First ask them to identify excluded inputs in a quotient. Then ask them to transform the quotient while keeping track of those exclusions. Finally, give them an equation in which a candidate must be rejected. The same restriction now does different work at each stage. Appendix~A places a further exercise on substitution between the transformation and the equation.
+
+There is a cost to dividing a lesson too finely. If every exercise names the operation to perform, students can follow the sequence without ever choosing a strategy. A useful test is to ask what decision remains after the instructions have been read. In the last cycle, for example, students should have to decide for themselves which proposed solutions to check and where to check them.
+
+\subsection{Planning for students who finish at different times}
+
+When a student finishes early, another exercise of the same kind can occupy time without helping a classmate. An alternative is to locate a step in the solution that someone could reasonably question. The student might be able to carry out a cancellation but have difficulty saying why the cancelled factor cannot vanish. A nearby classmate can propose a value at which to test that claim. In this way a quick solution becomes the starting point for a mathematical discussion.
+
+The instructor can plan this second task before class. It should be possible to state it briefly and to begin it without waiting for confirmation that the first answer is correct. If everyone needs the instructor's approval before proceeding, there is little time for individual help.
+
+\section{THE CLASSROOM ROUTINE}
+
+The hybrid instructor presented explanations and examples at the blackboard. The account of classroom practice draws on the instructor's recollection. Appendix~A and the accompanying worksheets illustrate how to adapt the routine to an 80-minute meeting. The timings and prompts are suggestions.
+
+\subsection{Instructor-led review}
+
+The instructor began by recalling the relevant material from earlier meetings and ended the review with a few short questions. The aim was to activate prior knowledge (Bransford et al., 2000) and give students who had difficulty studying at home a place to begin. In a trigonometry lesson, the instructor might sketch the unit circle and ask where sine vanishes and where cosine equals $-1$. Students use both answers to decide which inputs a quotient permits.
+
+\subsection{One cycle for each mathematical goal}
+
+The instructor often completed more than three cycles in a meeting. Each cycle addressed a small goal. The next one could introduce a related idea or increase the difficulty within the same topic. Students worked on their own solutions and spoke informally with classmates sitting nearby. The instructor recalled that students with different levels of preparation often sat next to one another. A student who saw how to proceed could explain a step to a neighbor while the instructor helped another student get started. This arrangement required no assigned groups.
+
+In the second cycle of Appendix~A, the class uses the difference of squares to verify
+\[
+  \frac{1-\cos x}{\sin x}=\frac{\sin x}{1+\cos x}
+\]
+on the common domain. Students then reverse the transformation individually and can compare the permitted inputs with a neighbor. The third cycle asks students to recognize when the same identity is useful. Its four stages illustrate how the instructor can organize the work.
+
+\textbf{Explanation.} Recall that one expression can replace another wherever both are defined and agree. Ask students to keep the domain of the original problem in view.
+
+\textbf{Shared example.} At the board, invite students to simplify $(1-\cos x)/\sin x+\cos x/\sin x$. Ask what makes the addition immediate. The class now has a reason to look for a common denominator.
+
+\textbf{Practice.} Ask each student to verify the following identity on its common domain.
+\[
+ \frac{\sin x}{1+\cos x}+\frac{1+\cos x}{\sin x}=2\csc x.
+\]
+Some students may recognize the fraction from the preceding cycle. Others may take a common denominator directly.
+
+\textbf{Feedback.} Compare the two approaches. Ask where each argument uses a nonzero factor. The response helps the instructor decide whether to revisit cancellation or move on to solving an equation (Hattie \& Timperley, 2007).
+
+\subsection{Deciding how much help to give}
+
+Consider three possible responses to the practice problem above. These examples are prompts for planning a lesson. They do not reproduce conversations from the study.
+
+\textbf{A student has written nothing.} Ask the student to point to a fraction that also appears in the shared example. If the student recognizes it but cannot see a use for it, ask which denominator would make the addition easier. Then leave the student to write the next line. A useful reason to return a moment later is to see whether the student can now carry out the substitution.
+
+\textbf{A student has begun a longer calculation.} A student who has formed a common denominator has $\sin^2 x+(1+\cos x)^2$ in the numerator. Ask which terms combine after expansion. The longer calculation gives the class an independent check on the substitution. Invite a nearby student who used the substitution to identify where the two arguments first give equivalent expressions with the same denominator.
+
+\textbf{A student has finished early.} Ask whether replacing the first fraction by the expression from the board changes the domain of the whole sum. At $x=0$ the first fraction in the practice problem is defined and its replacement is undefined. The second term already excludes zero. In fact, it excludes every multiple of $\pi$, precisely the inputs that could cause trouble in making the substitution. The replacement preserves the domain of the sum even though the two expressions used for its first term have different natural domains. The student can test this explanation with a neighbor while the instructor returns to someone who needed a hint.
+
+In each case the instructor has a reason to stop helping. Once the student can identify a next step, the instructor can leave that step to the student. When several students cannot make the same decision, a short return to the board may be more useful than repeating the same hint to each student.
+
+\subsection{Closing the lesson and independent practice}
+
+The instructor closed by reviewing the main equations and ideas, identifying what still needed practice and asking students what they considered most important. The question invites students to assess their own understanding (Flavell, 1979). In a lesson on lines, for example, a student might point out that $ax+by=c$, with $(a,b)\ne(0,0)$, includes vertical lines, whereas $y=mx+b$ cannot represent them. For instance, what choice of coefficients gives a vertical line?
+
+
+A follow-up task can test the distinction with very little calculation. Give students the point $(2,-1)$ and ask for two lines through it, one with slope zero and one with undefined slope. The answers $y=-1$ and $x=2$ reveal which coordinate must remain fixed. A student who gives the same answer twice has made a difficulty visible that might have remained hidden in a correct recitation of the two forms. Independent practice can begin with a new point and the same question, then move to a line parallel to one specified by two points.
+
+\section{FOUR SECTIONS OF MATHEMATICS I}
+
+\subsection{Setting and comparison}
+
+Mathematics~I was a first-semester precalculus course at a Chilean university. According to the hybrid instructor, students were randomly assigned to sections within each of two programs, Informatics and Mining. Each instructor taught one section in each program. Neither instructor had previously taught Mathematics~I at this university.
+
+One author taught the two hybrid sections, H1 and H2 ($n=37$ and $44$), using the routine described in Section~4. The instructor had taught university mathematics for nine years and was using this routine for the first time. The other instructor had eleven years of teaching experience and taught T1 and T2 ($n=49$ and $45$) primarily through traditional lectures. We have no systematic observations of how often either instructor used specific activities.
+
+All four sections followed the same syllabus in the same semester. The hybrid instructor prepared lecture notes in \LaTeX{} with worked examples. Both instructors based their lectures on these notes. Students in all four sections received the same notes and exercise guides.
+
+Each section met three times a week for two 40-minute periods per meeting, totaling 240 minutes per week. The hybrid instructor used part of that time for guided practice.
+
+Students took a diagnostic exam before the semester. Its results were unavailable for this analysis, so we could not compare initial preparation across sections.
+
+The two instructors jointly designed the four course exams and their grading rubrics. All sections took the same exams. Each exam assessed only its own unit. Exam~1 covered logic, sets and polynomials. Exam~2 covered geometry, including area, volume and equations of lines. Exam~3 covered triangle trigonometry, trigonometric identities and inequalities, including those involving absolute values. Exam~4 covered functions, limits and continuity.
+
+Each instructor graded the exams of their own sections using the same rubrics and point allocations for each question. To reduce the potential for bias, both instructors avoided reading students' names while grading.
+
+\subsection{Exam participation and grades}
+
+We excluded blank rows and assessment weights, checked for duplicate enrollments and retained the verified entry for one student listed in both formats. The resulting roster comprised 175 students. The university records used a 1.0--7.0 scale. In these records, 1.0 indicated absence from an exam. We counted each such entry as an absence and excluded it from the calculation of that exam's mean.
+
+Of the 94 students in the lecture sections, 78 (83.0\%) sat all four exams, 10 sat one to three and six sat none. Of the 81 students in the hybrid sections, 64 (79.0\%) sat all four, 12 sat one to three and five sat none. These figures describe participation in examinations. They provide no information about attendance at regular classes.
+
+\subsection{Performance among students who sat each exam}
+
+Table~\ref{tab:means} includes every available score, even when the student missed another exam. We pooled students within each format and calculated differences as hybrid minus lecture. The groups had nearly identical means on exam~1, although the two hybrid sections had the highest and lowest section means (Figure~\ref{fig:paths}). Exam~1 took place during the course and cannot establish equivalence in prior preparation.
+
+\begin{table}[!htb]
+\centering
+\caption{Exam participation and mean grade among those present. Attendance counts use the full roster as denominator. Differences use unrounded means.}
+\label{tab:means}
+\begin{tabular}{crrrrr}
+\toprule
+ & \multicolumn{2}{c}{Lecture} & \multicolumn{2}{c}{Hybrid} & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Exam & Present & Mean & Present & Mean & Difference\\
+\midrule
+1 & 85/94 & 4.66 & 74/81 & 4.68 & $+0.01$\\
+2 & 88/94 & 3.89 & 71/81 & 5.78 & $+1.89$\\
+3 & 85/94 & 3.84 & 71/81 & 4.61 & $+0.78$\\
+4 & 79/94 & 3.43 & 67/81 & 4.96 & $+1.53$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htb]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=.95\textwidth,height=.51\textwidth,xmin=.9,xmax=4.1,ymin=2.8,ymax=6.2,
+xtick={1,2,3,4},xlabel={Assessment number},ylabel={Mean grade},
+ymajorgrids=true,grid style={gray!25},legend columns=4,legend style={at={(.5,1.02)},anchor=south,draw=none,font=\small}]
+\addplot[thick,red!65!black,mark=*] coordinates {(1,4.854762)(2,4.434884)(3,4.050000)(4,3.690000)};
+\addlegendentry{T1}
+\addplot[thick,red!65!black,dashed,mark=square*] coordinates {(1,4.472093)(2,3.371111)(3,3.632558)(4,3.156410)};
+\addlegendentry{T2}
+\addplot[thick,blue!65!black,mark=triangle*] coordinates {(1,4.351515)(2,5.590625)(3,4.486667)(4,5.011111)};
+\addlegendentry{H1}
+\addplot[thick,blue!65!black,dashed,mark=diamond*] coordinates {(1,4.936585)(2,5.933333)(3,4.707317)(4,4.917500)};
+\addlegendentry{H2}
+\end{axis}
+\end{tikzpicture}
+\caption{Mean grades among students present for each exam in the lecture (T1, T2) and hybrid (H1, H2) sections. The students contributing to each point can change between exams. The vertical axis shows part of the 1--7 scale.}
+\label{fig:paths}
+\end{figure}
+
+Both hybrid sections had higher means than either lecture section on exams~2, 3 and~4. The correspondence between section labels and programs was unavailable. Since both hybrid means exceeded both lecture means, the hybrid mean was higher within each program under either possible pairing. We cannot give the size of the difference for a named program. The largest pooled difference occurred on exam~2. On that exam, 87.7\% of the hybrid roster and 93.6\% of the lecture roster were present. Variation in participation matters because students who miss an exam may differ systematically from those who take it.
+
+
+\subsection{Following the same students across exams}
+
+We repeated the comparison among the 142 students who took all four exams. For this fixed group, the differences in mean grade were $0.14$, $1.93$, $0.77$ and $1.59$ points, respectively. The pattern therefore persists when the same students contribute to every mean, although this restriction selects students on exam participation.
+
+To describe within-student change, we fitted a straight line to each of these students' grades against exam number. The mean slope was $-0.397$ in the lecture sections and $-0.078$ in the hybrid sections, a difference of $0.319$ grade points per exam. The median slopes were $-0.41$ and $-0.04$, respectively.
+
+The slope comparison depends on the starting point. Over exams~2 through~4, the contrast was $-0.169$. For three equally spaced indices, the slope is half the change between the endpoints. Among students who sat all four exams, the gap between formats narrowed from $1.93$ to $1.59$ points over these two intervals, even though hybrid means remained higher throughout. Appendix~B reports the other omissions. Each exam covered a different unit. The slope therefore combines changes in student performance with differences in content and possible differences in difficulty. It cannot measure a rate of learning. We emphasize the individual exam means because a single slope obscures the changes in the gap.
+
+\section{DISCUSSION}
+
+\subsection{What changed after the first exam?}
+
+Section means reveal differences that disappear when grades are pooled by format. On exam~1 the difference between formats was about one hundredth of a grade point. Yet the two hybrid sections were separated by $0.59$ points, with H1 below both lecture sections and H2 above both. A reader who saw only the pooled means might reasonably imagine four similar starting points. The four sections give a different picture. In addition, students had already received instruction by the time they sat this exam.
+
+The largest gap, $1.89$ grade points on exam~2, arose from movement in both directions. Among those present, the hybrid mean rose by $1.10$ points from the first exam while the lecture mean fell by $0.77$. Both hybrid sections moved up and both lecture sections moved down. Even the lower hybrid mean on exam~2 ($5.59$) exceeded the higher lecture mean ($4.43$). The separation was visible across all four sections.
+
+The content of exam~2 suggests a question about how students begin a problem. In the lesson on lines described in Section~4.4, choosing an equation is itself a mathematical decision. A student who starts every problem with $y=mx+b$ will encounter a difficulty with a vertical line before any numerical calculation is needed. A similar distinction arises in geometry. A student may know how to calculate both area and volume yet have difficulty deciding which quantity a problem calls for.
+
+These examples suggest a way to investigate the gap. A future analysis could distinguish points awarded for setting up a problem from points awarded for carrying out a calculation, where the rubric allows that distinction. The examples illustrate the proposed analysis and do not reconstruct exam questions. With only total grades, we cannot tell whether any particular topic or step accounted for the difference.
+
+On exam~3 the hybrid mean fell by $1.16$ points, while the lecture mean fell by $0.05$. By exam~4 the gap had widened again. The smaller gap on the exam that included trigonometric identities is instructive. Although Appendix~A illustrates the routine with an identity, the exam also assessed triangle trigonometry and inequalities. An overall grade cannot tell us how students handled the domain restrictions highlighted in the lesson.
+
+\subsection{Who contributed to the comparison?}
+
+A section mean reflects both the performance of the students present and the composition of that group. Consider H1. Of 37 students, 33 took the first exam and 27 took the fourth. The mean among those present rose from $4.35$ to $5.01$. Among the 27 students in H1 who took all four exams, the corresponding means were $4.71$ and $5.01$. Restricting the comparison to the same students reduces the apparent increase by more than half. This example shows what is lost if attendance is reported only for the course as a whole.
+
+The difference between formats on exam~2, by contrast, was similar under both ways of counting students. It was $1.89$ among those present and $1.93$ among students who sat all four exams. Changing participation across occasions therefore does not fully explain the pattern in the available grades. Students who completed all four exams may still differ from those who missed one or more. Neither calculation tells us what absent students would have scored.
+
+\subsection{What would count as evidence of individual help?}
+
+The main instructional claim concerns how students spend the minutes after an example. Two classes could devote equal time to practice and still offer very different opportunities for individual help. In one, the instructor might spend the whole interval answering questions from a single student. In another, several brief conversations might enable students across the room to take their next step. Aggregate grades cannot distinguish these situations.
+
+A useful observation would begin when the instructor releases a problem to the class. An observer could record which students begin unaided, which receive a hint from a peer or the instructor, and what the student does immediately after the hint. If the instructor supplies the missing factor and the student copies it, the completed line offers little evidence of independent reasoning. If the student can choose a factor in a second example and explain why it works, the instructor has more information about what the student can now do. A brief individual task at the close of class would make this distinction visible after a discussion with a neighbor.
+
+The instructor recalled no resistance to the routine and reported that students welcomed immediate help. This impression leaves open whether students found it easier to ask for help. An instructor might interpret fewer public questions as greater confidence, although students might instead be asking peers or remaining silent. A private question about where students sought help, paired with a question about whether they received it, would address this issue more directly. A claim about mathematics anxiety would require a separate measure.
+
+\subsection{Scope of the evidence}
+
+Random assignment within programs reduces the opportunity for students to select a preferred instructor. Chance differences in preparation remain possible, and the students present on a given exam day may differ from those originally assigned. With only one section per format in each program, a comparison within a program also compares two particular classes.
+
+Students in both formats had access to the same worked examples and exercises. What could differ was when students attempted a problem and whether help was available at that point. We did not track how students used the materials or how much class time they spent solving problems or receiving individual help.
+
+Both instructors were experienced, but each taught and graded only one format. Common rubrics and identical point allocations specified how much each question counted. Avoiding students' names addressed one possible source of bias, but neither precaution establishes that the two instructors awarded partial credit in the same way. The comparisons in Appendix~B cannot separate teaching format, instructor and grader. A future study could have both instructors independently score a sample of scripts with student and section identifiers removed. Comparing their scores on the same responses would help assess grading consistency.
+
+A stronger design would involve several instructors teaching sections in both formats, with the allocation of formats varied within instructor. Observations in both conditions would establish how much the classroom activities actually differed. A later individual task could then test whether students retained the reasoning after the immediate support was withdrawn.
+
+\section{PRACTICAL CONSIDERATIONS}
+
+\textbf{Making it easier to ask.} The instructor recalled that some students were reluctant to ask a professor about a step they believed should be easy. An instructor can use the practice period to ask a student quietly, ``Which part have you decided on so far?'' The student can point to a line of work without first having to formulate a question in front of the class. This prompt is illustrative. We did not measure whether reluctance decreased.
+
+\textbf{When several students are stuck.} Ask a student to point to the last line they can justify. If the same gap appears across the room, pause for a short explanation and ask everyone to retry that step. If only a few students need help, offer a hint locally while the others continue.
+
+\textbf{When one student supplies the answer.} Ask the student receiving help to try the next step independently. For example, a neighbor might suggest multiplying by $1+\cos x$. The student who received the suggestion can then explain which inputs allow division by that same factor.
+
+\textbf{When nearby students share a difficulty.} Put two partial solutions on the board and ask each student to choose one line to defend. A student who can explain the domain has something to contribute even before finishing the algebra. A useful follow-up is to ask where the same restriction enters the other solution.
+
+\textbf{Adapting the cycle to a shorter period.} In a 50-minute meeting, one could spend five minutes on review, use two 20-minute cycles and reserve five minutes for the closing question. For the lesson in Appendix~A, a natural stopping point is the end of the second cycle. At the next meeting, ask students to reconstruct the identity and state its domain before introducing the sum. This gives the review a concrete purpose and preserves the opportunity to attempt each new step.
+
+\textbf{When time runs short.} Preserve time for students to explain one decision. The instructor can supply a routine calculation at the board or defer an additional exercise. If only one student finishes, ask a classmate to check its solution against the original problem. These adaptations are suggestions for instructors.
+
+\textbf{Preparing a second lesson.} The suggested worksheet on equations of lines uses two longer cycles. The first asks students to check whether a proposed line satisfies both a point and a direction condition. The second changes the direction to vertical. An instructor can reuse the same point throughout so that the change in direction is the only new feature.
+
+\section{CONCLUSION}
+
+The routine is designed to make time for individual help by repeatedly giving the rest of the class a task worth doing. A student who has already solved the problem can explain a choice or check a classmate's argument. At the same time, the instructor can work through the first obstacle with a student who might otherwise leave the room without having started.
+
+Among students present for each exam, both sections using the routine had higher means than both lecture sections on the last three exams. The size of the gap varied, and the fitted slope contrast depended on the starting assessment. Because each instructor taught only one format, the data cannot establish which features of teaching account for the differences. For instructors trying this routine, one question worth recording after the lesson is which students took the next step on their own after a brief conversation.
+
+\section*{Data Availability}
+Individual course records remain confidential. The accompanying materials include aggregate summaries, scripts for checking the calculations and a separate fictional dataset for demonstrating the analysis. The aggregate summaries cannot independently recover individual ranks.
+
+\section*{Ethics Statement}
+The analysis used routinely collected course grades. Email addresses were used to resolve duplicate enrollment and excluded from the statistical analysis.
+
+\section*{Use of generative AI}
+The authors used OpenAI ChatGPT to help draft and revise the exposition and discussion, develop illustrative exercises, prepare analysis code and check numerical results. The illustrative lesson in Appendix~A and the accompanying worksheets were developed for this article. They are distinct from the lecture notes and exercise guides used in the course.
+
+
+\begin{thebibliography}{99}\setlength{\itemsep}{2pt}\setlength{\parsep}{0pt}
+
+\bibitem{Adams2018} Adams, C., \& Dove, A. 2018. Calculus Students Flipped Out: The Impact of Flipped Learning on Calculus Students' Achievement and Perceptions of Learning. \emph{PRIMUS}. 28(6): 600--615. DOI: 10.1080/10511970.2017.1332701.
+
+\bibitem{Bransford2000} Bransford, J., et al. 2000. \emph{How People Learn: Brain, Mind, Experience, and School}. Washington, DC: National Academy Press.
+
+\bibitem{Chamberlain2021} Chamberlain, D., et al. 2021. Transitioning to an Active Learning Environment for Calculus at the University of Florida. \emph{PRIMUS}. 31(3--5): 517--531. DOI: 10.1080/10511970.2020.1769235.
+
+\bibitem{Cohen1988} Cohen, J. 1988. \emph{Statistical Power Analysis for the Behavioral Sciences}. 2nd ed. Hillsdale, NJ: Lawrence Erlbaum.
+\bibitem{Cooper2018} Cooper, K.~M., Downing, V.~R., \& Brownell, S.~E. 2018. The influence of active learning practices on student anxiety in large-enrollment college science classrooms. \emph{International Journal of STEM Education}. 5: 23. DOI: 10.1186/s40594-018-0123-6.
+
+\bibitem{Dewey1938} Dewey, J. 1938. \emph{Experience and Education}. New York: Kappa Delta Pi.
+
+\bibitem{Ernest1991} Ernest, P. 1991. \emph{The Philosophy of Mathematics Education}. London: Falmer Press.
+
+\bibitem{Ernest2016} Ernest, P., et al. 2016. \emph{The Philosophy of Mathematics Education}. ICME-13 Topical Surveys. Cham: Springer. DOI: 10.1007/978-3-319-40569-8.
+
+\bibitem{Flavell1979} Flavell, J.~H. 1979. Metacognition and cognitive monitoring: A new area of cognitive--developmental inquiry. \emph{American Psychologist}. 34(10): 906--911.
+
+\bibitem{Freeman2014} Freeman, S., et al. 2014. Active learning increases student performance in science, engineering, and mathematics. \emph{Proceedings of the National Academy of Sciences}. 111(23): 8410--8415.
+
+\bibitem{Freudenthal1991} Freudenthal, H. 1991. \emph{Revisiting Mathematics Education: China Lectures}. Dordrecht: Kluwer Academic Publishers.
+
+\bibitem{Hattie2007} Hattie, J., \& Timperley, H. 2007. The power of feedback. \emph{Review of Educational Research}. 77(1): 81--112. DOI: 10.3102/003465430298487.
+
+\bibitem{Kast1993} Kast, D. 1993. Collaborative Calculus. \emph{PRIMUS}. 3(1): 53--61. DOI: 10.1080/10511979308965688.
+
+
+\bibitem{Mingus2024} Mingus, T.T.Y., et al. 2025. Our Journey from Collaborative Coordination to a Specifications-Based Grading Approach in Calculus 1. \emph{PRIMUS}. 35(4--5): 522--544. DOI: 10.1080/10511970.2024.2375719.
+
+
+\bibitem{Spencer2023} Spencer, D., et al. 2023. Utilizing a Blended + Flipped Learning Approach in a Calculus for Life and Management Sciences Classroom. \emph{PRIMUS}. 33(6): 670--690. DOI: 10.1080/10511970.2022.2122645.
+
+\bibitem{StoneJohnstone2024} Stone-Johnstone, A., et al. 2025. Mathematics Equity through Teaching Actively: Centering Equity in Our Active Learning Pursuits. \emph{PRIMUS}. 35(4--5): 479--492. DOI: 10.1080/10511970.2024.2354813.
+
+
+\end{thebibliography}
+
+\clearpage
+
+\section*{Appendix A. Four cycles in an 80-minute lesson}
+
+This plan illustrates how to move from checking a denominator to solving an equation. The times are examples. During practice, ask students who finish early to justify a step to a peer while you help students who have yet to begin.
+
+\textbf{Opening review (0--10 minutes).} Sketch the unit circle and recall how the coordinates represent cosine and sine. End with two brief questions. Where is $\sin x=0$? Where is $\cos x=-1$? Record $k\pi$ and $(2k+1)\pi$, respectively, for $k\in\mathbb Z$.
+
+\textbf{1. Identify the domain (10--25 minutes).} Explain the restriction on a quotient and define $\csc x=1/\sin x$. At the board, identify the excluded inputs of $(1-\cos x)/\sin x$. Ask each student to do the same for $\sin x/(1+\cos x)$. Compare the exclusions at $0$ and $\pi$. The first expression excludes every multiple of $\pi$, the second only odd multiples. Their common domain excludes all multiples of $\pi$.
+
+\textbf{2. Choose a factor (25--40 minutes).} Recall the Pythagorean identity. At the board, ask which factor turns $1-\cos x$ into $\sin^2 x$. On the common domain, obtain
+\[
+ \frac{1-\cos x}{\sin x}
+ =\frac{(1-\cos x)(1+\cos x)}{\sin x(1+\cos x)}
+ =\frac{\sin x}{1+\cos x}.
+\]
+Ask students to reverse the argument by multiplying the right side by $(1-\cos x)/(1-\cos x)$. Ask students to check the cancellation and explain to a neighbor why the multiplier is defined. If a student is stuck, ask what product would produce $1-\cos^2 x$. Discuss why the reversed argument fails at zero.
+
+\textbf{3. Recognize a useful substitution (40--55 minutes).} Explain how equal expressions can be exchanged on their common domain. At the board, simplify $(1-\cos x)/\sin x+\cos x/\sin x$. Ask how one might obtain a common denominator in the next problem. Have each student verify
+\[
+ \frac{\sin x}{1+\cos x}+\frac{1+\cos x}{\sin x}=2\csc x.
+\]
+Compare two approaches. Substitution gives $2/\sin x$ immediately. A common denominator gives numerator $2(1+\cos x)$ over $\sin x(1+\cos x)$. Ask why that cancellation is valid and which inputs remain excluded.
+
+\textbf{4. Check candidate solutions (55--75 minutes).} Contrast an identity with an equation. On $[0,2\pi)$ factor $\sin^2 x=\sin x$ to obtain $0,\pi/2,\pi$. Ask each student to solve $(1-\cos x)/\sin x=1$ on the same interval. Squaring $\sin x+\cos x=1$ gives $\sin x\cos x=0$. The domain excludes $0,\pi$. Substitution rejects $3\pi/2$, leaving only $\pi/2$.
+
+\textbf{Closing (75--80 minutes).} Review the identity and ask which restriction mattered most. Why reject $0$ and $3\pi/2$? The first makes the quotient undefined. The second gives $-1$. For practice, solve $(1+\cos x)/\sin x=1$ on the same interval.
+
+
+\clearpage
+\section*{Appendix B. Exam participation and fitted slopes}
+
+\textbf{Two populations.} The comparison in Table~\ref{tab:means} uses everyone who sat the exam in question. The analysis below follows only students who sat all four exams. Of the 33 students outside this group, 22 contributed at least one score to Table~\ref{tab:means}. The other 11 contributed only to the roster counts. We did not impute missing scores.
+
+\begin{center}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Format & $n$ & Exam 1 & Exam 2 & Exam 3 & Exam 4 & Mean slope\\
+\midrule
+Lecture &78&4.760&4.036&3.996&3.451&$-0.397$\\
+Hybrid &64&4.905&5.964&4.770&5.042&$-0.078$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Calculation.} For each student in this group we fit an intercept and a slope to the four grades $y_{ij}$ using the exam indices $j=1,2,3,4$. The indices have mean $2.5$ and squared deviations summing to $5$, giving
+\[
+ b_i=\frac{\sum_{j=1}^4(j-2.5)y_{ij}}{5}
+ =\frac{-3y_{i1}-y_{i2}+y_{i3}+3y_{i4}}{10}.
+\]
+By linearity, the mean slope equals the slope through the four unrounded means for the same students. Weighting the two sections in each format equally gives a slope difference of $0.325$, compared with $0.319$ when each student has equal weight.
+
+\textbf{Direction of change.} We applied the integer weights above to grades expressed in tenths to classify slopes without rounding. Strictly positive slopes occurred for $13/78$ (16.7\%) lecture students and $29/64$ (45.3\%) hybrid students. One hybrid student had a zero slope. A positive fitted slope allows declines between individual exams.
+
+\textbf{Omitting one exam.} Holding the same 142 students fixed, we refitted the lines with the remaining three original indices and retained their spacing. The table gives hybrid minus lecture in grade points per exam.
+\begin{center}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Exam omitted & None & 1 & 2 & 3 & 4\\
+\midrule
+Slope difference & $0.319$ & $-0.169$ & $0.458$ & $0.389$ & $0.315$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Only omission of the first exam reverses the sign. This check examines the sensitivity of a linear summary to the sequence of exams.
+
+\textbf{Exploratory calculations.} Treating the 142 individual slopes as independent gives a pooled two-sample $t=4.499$ with 140 degrees of freedom (two-sided $p=0.000014$) and Cohen's $d=0.759$ (Cohen, 1988). For the hybrid group, the Mann--Whitney statistic is $U=3494$ (two-sided asymptotic $p=0.000043$ with tie and continuity corrections). These tests ignore clustering within sections and cannot establish a teaching effect.
+
+\end{document}
