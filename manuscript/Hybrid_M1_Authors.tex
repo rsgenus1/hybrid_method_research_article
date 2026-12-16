@@ -288,13 +288,13 @@ The routine is designed to make time for individual help by repeatedly giving th
 Among students present for each exam, both sections using the routine had higher means than both lecture sections on the last three exams. The size of the gap varied, and the fitted slope contrast depended on the starting assessment. Because each instructor taught only one format, the data cannot establish which features of teaching account for the differences. For instructors trying this routine, one question worth recording after the lesson is which students took the next step on their own after a brief conversation.
 
 \section*{Data Availability}
-Individual course records remain confidential. The accompanying materials include aggregate summaries, scripts for checking the calculations and a separate fictional dataset for demonstrating the analysis. The aggregate summaries cannot independently recover individual ranks.
+The \href{https://github.com/rsgenus1/hybrid_method_research_article}{GitHub repository} contains the manuscript and its \LaTeX{} source, including the section means and plotting code for Figure~\ref{fig:paths}. Table~\ref{tab:means} and Appendix~B report aggregate results. Individual student records remain confidential.
 
 \section*{Ethics Statement}
 The analysis used routinely collected course grades. Email addresses were used to resolve duplicate enrollment and excluded from the statistical analysis.
 
 \section*{Use of generative AI}
-The authors used OpenAI ChatGPT to help draft and revise the exposition and discussion, develop illustrative exercises, prepare analysis code and check numerical results. The illustrative lesson in Appendix~A and the accompanying worksheets were developed for this article. They are distinct from the lecture notes and exercise guides used in the course.
+The authors used OpenAI ChatGPT to help prepare the figure and its plotting code, write analysis code, check numerical results, and edit the English for grammar and clarity. ChatGPT also assisted with drafting and revising the exposition and discussion and developing illustrative exercises. The lesson in Appendix~A and the accompanying worksheets were developed for this article and are distinct from the course materials.
 
 
 \begin{thebibliography}{99}\setlength{\itemsep}{2pt}\setlength{\parsep}{0pt}
@@ -305,7 +305,7 @@ The authors used OpenAI ChatGPT to help draft and revise the exposition and disc
 
 \bibitem{Chamberlain2021} Chamberlain, D., et al. 2021. Transitioning to an Active Learning Environment for Calculus at the University of Florida. \emph{PRIMUS}. 31(3--5): 517--531. DOI: 10.1080/10511970.2020.1769235.
 
-\bibitem{Cohen1988} Cohen, J. 1988. \emph{Statistical Power Analysis for the Behavioral Sciences}. 2nd ed. Hillsdale, NJ: Lawrence Erlbaum.
+
 \bibitem{Cooper2018} Cooper, K.~M., Downing, V.~R., \& Brownell, S.~E. 2018. The influence of active learning practices on student anxiety in large-enrollment college science classrooms. \emph{International Journal of STEM Education}. 5: 23. DOI: 10.1186/s40594-018-0123-6.
 
 \bibitem{Dewey1938} Dewey, J. 1938. \emph{Experience and Education}. New York: Kappa Delta Pi.
@@ -403,6 +403,6 @@ Slope difference & $0.319$ & $-0.169$ & $0.458$ & $0.389$ & $0.315$\\
 \end{center}
 Only omission of the first exam reverses the sign. This check examines the sensitivity of a linear summary to the sequence of exams.
 
-\textbf{Exploratory calculations.} Treating the 142 individual slopes as independent gives a pooled two-sample $t=4.499$ with 140 degrees of freedom (two-sided $p=0.000014$) and Cohen's $d=0.759$ (Cohen, 1988). For the hybrid group, the Mann--Whitney statistic is $U=3494$ (two-sided asymptotic $p=0.000043$ with tie and continuity corrections). These tests ignore clustering within sections and cannot establish a teaching effect.
+\textbf{Scope of the comparison.} Students shared classrooms, and each instructor taught only one format. We report these differences descriptively because the 142 students do not represent 142 independent implementations of the teaching formats.
 
 \end{document}
